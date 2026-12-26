@@ -1,0 +1,14 @@
+#Tip {
+  position: fixed;
+  width: fit-content;
+  height: fit-content;
+  background-color: gray;
+  display: block;
+  pointer-events: none;
+  padding: 0.5rem;
+  border: solid black;
+}
+
+h1 {
+  color: white;
+}
